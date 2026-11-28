@@ -30,7 +30,6 @@ body {
 }
 
 body {
-
     font-family:
         -apple-system,
         BlinkMacSystemFont,
@@ -45,7 +44,11 @@ body {
 
     color: white;
 
-    padding: 6px;
+    padding:
+        calc(env(safe-area-inset-top) + 32px)
+        6px
+        6px
+        6px;
 
     overflow-y: auto;
 }
