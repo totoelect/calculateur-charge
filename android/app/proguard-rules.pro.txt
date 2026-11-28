@@ -1,5 +1,0 @@
-# Charge EV
-
--keep class com.getcapacitor.** { *; }
-
--dontwarn com.getcapacitor.**
