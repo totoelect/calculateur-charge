@@ -1,0 +1,87 @@
+# =========================
+# Node.js
+# =========================
+
+node_modules/
+npm-debug.log*
+
+# =========================
+# Capacitor
+# =========================
+
+dist/
+build/
+
+# =========================
+# Android Build
+# =========================
+
+android/.gradle/
+
+android/build/
+
+android/app/build/
+
+# Android Studio
+*.iml
+
+.idea/
+
+# SDK local Android
+local.properties
+
+# =========================
+# Signing Keys
+# =========================
+
+*.jks
+
+*.keystore
+
+*.pem
+
+# =========================
+# Logs
+# =========================
+
+*.log
+
+# =========================
+# OS Files
+# =========================
+
+.DS_Store
+
+Thumbs.db
+
+# =========================
+# Temporary Files
+# =========================
+
+*.tmp
+
+*.temp
+
+# =========================
+# Cache
+# =========================
+
+.cache/
+
+.gradle/
+
+# =========================
+# VS Code
+# =========================
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# =========================
+# Generated APK/AAB
+# =========================
+
+*.apk
+
+*.aab
