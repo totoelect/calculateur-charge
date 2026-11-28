@@ -1,0 +1,41 @@
+{
+  "id": "/",
+  "name": "Calculateur de Charge",
+  "short_name": "Charge EV",
+  "description": "Calculateur de temps de recharge pour véhicule électrique de 7 à 22kw",
+
+  "lang": "fr",
+  "dir": "ltr",
+
+  "start_url": "./",
+  "scope": "./",
+
+  "display": "standalone",
+  "orientation": "portrait",
+
+  "background_color": "#061321",
+  "theme_color": "#007AFF",
+
+  "categories": [
+    "utilities",
+    "productivity",
+    "auto"
+  ],
+
+  "prefer_related_applications": false,
+
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
