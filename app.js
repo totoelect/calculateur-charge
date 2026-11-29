@@ -25,9 +25,9 @@ document.getElementById('temps').textContent=h+' h '+String(m).padStart(2,'0')+'
                   document.getElementById(
     'kilometres'
 ).textContent =
-    'Autonomie à la fin de la charge : '
+    'Chargée pour : '
     + Math.round(autonomieFinale)
-    + ' km';
+    + ' kms';
                   document.getElementById('puissance').textContent='Puissance utilisée : '+puissanceUtilisee.toFixed(1).replace('.',',')+' kW';const type=(phase==='mono'||vehiculeMonophase)?'1Φ':'3Φ';document.getElementById('puissanceInstallation').textContent='Installation : '+type+' à '+amp+' A ('+puissanceInstallation.toFixed(1).replace('.',',')+' kW)';document.getElementById('puissanceVehicule').textContent='Véhicule : '+puissanceMaxVehicule.toFixed(1).replace('.',',')+' kW max';document.getElementById('puissanceReelle').textContent='Puissance utilisée : '+puissanceUtilisee.toFixed(1).replace('.',',')+' kW';document.getElementById('etat').textContent=puissanceUtilisee<4?'🟢 Charge lente':(puissanceUtilisee<11?'🟡 Charge accélérée':'⚡ Charge rapide AC');sauvegarder();}
 document.addEventListener('DOMContentLoaded',() => {
 
