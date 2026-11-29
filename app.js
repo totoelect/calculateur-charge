@@ -103,7 +103,11 @@ document.addEventListener(
         }
 function isAPK() {
 
-    return window.location.protocol === "capacitor:";
+    return (
+        window.Capacitor &&
+        window.Capacitor.isNativePlatform &&
+        window.Capacitor.isNativePlatform()
+    );
 
 }
         document.addEventListener(
