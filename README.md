@@ -18,14 +18,8 @@ Utiliser l'application :
 - Gestion monophasée (1Φ)
 - Gestion triphasée (3Φ)
 - Intensités réglables :
-  - 8 A
-  - 10 A
-  - 12 A
-  - 14 A
-  - 16 A
-  - 20 A
-  - 25 A
-  - 32 A
+  - 8 A  - 10 A - 12 A - 14 A
+  - 16 A - 20 A - 25 A - 32 A
 - Calcul de la puissance réellement disponible
 - Prise en compte de la limite du chargeur embarqué du véhicule
 - Interface optimisée mobile
