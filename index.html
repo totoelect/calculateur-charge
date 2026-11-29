@@ -79,6 +79,10 @@
             Énergie chargée : 0,0 kWh
         </div>
 
+        <div id="kilometres">
+            Autonomie récupérée : 0 km
+        </div>
+
         <div id="puissance">
             Puissance utilisée : 0,0 kW
         </div>
@@ -113,16 +117,20 @@
                     step="0.1"
                     value="11"
                     oninput="update()">
+               
+                <input
+                    id="autonomie"
+                    type="number"
+                    value="300"
+                    oninput="update()">
 
             </div>
 
-            <div class="battery-units">
-
-                <span>kWh</span>
-
-                <span>kW max</span>
-
-            </div>
+           <div class="battery-units">
+    <span>kWh</span>
+    <span>kW max</span>
+    <span>km max</span>
+</div>
 
         </div>
 
