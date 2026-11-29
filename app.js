@@ -16,3 +16,36 @@ document.getElementById('temps').textContent=h+' h '+String(m).padStart(2,'0')+'
 document.addEventListener('DOMContentLoaded',()=>{chargerPreferences();setAmp(parseInt(document.getElementById('amp')?.value)||8);setPhase(document.getElementById('phase')?.value||'tri');update();});📱 Application Android
 
 [ ⬇ Télécharger l'APK Android ]
+  let deferredPrompt;
+
+window.addEventListener(
+    "beforeinstallprompt",
+    (e) => {
+
+        e.preventDefault();
+
+        deferredPrompt = e;
+
+        const btn =
+            document.getElementById(
+                "installBtn"
+            );
+
+        btn.style.display = "flex";
+
+        btn.addEventListener(
+            "click",
+            async () => {
+
+                deferredPrompt.prompt();
+
+                await deferredPrompt.userChoice;
+
+                deferredPrompt = null;
+
+                btn.style.display =
+                    "none";
+            }
+        );
+    }
+);
