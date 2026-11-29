@@ -18,12 +18,17 @@ const energie=((cible-actuel)*capacite)/100;const kilometres =
                   const vehiculeMonophase=puissanceMaxVehicule<8;let puissanceInstallation=(phase==='mono'||vehiculeMonophase)?(230*amp)/1000:(1.732*400*amp)/1000;puissanceInstallation*=RENDEMENT;const puissanceUtilisee=Math.min(puissanceInstallation,puissanceMaxVehicule);
 if(puissanceUtilisee<=0){document.getElementById('temps').textContent='--';return;}
 const heures=energie/puissanceUtilisee;let h=Math.floor(heures);let m=Math.round((heures-h)*60);if(m>=60){h++;m=0;}
-document.getElementById('temps').textContent=h+' h '+String(m).padStart(2,'0')+' min';document.getElementById('energie').textContent='Énergie chargée : '+energie.toFixed(1).replace('.',',')+' kWh';document.getElementById(
+document.getElementById('temps').textContent=h+' h '+String(m).padStart(2,'0')+' min';document.getElementById('energie').textContent='Énergie chargée : '+energie.toFixed(1).replace('.',',')+' kWh';
+                  const autonomieFinale =
+    (cible / 100)
+    * autonomieMax;
+                  document.getElementById(
     'kilometres'
 ).textContent =
-    'Autonomie récupérée : '
-    + Math.round(kilometres)
-    + ' km';document.getElementById('puissance').textContent='Puissance utilisée : '+puissanceUtilisee.toFixed(1).replace('.',',')+' kW';const type=(phase==='mono'||vehiculeMonophase)?'1Φ':'3Φ';document.getElementById('puissanceInstallation').textContent='Installation : '+type+' à '+amp+' A ('+puissanceInstallation.toFixed(1).replace('.',',')+' kW)';document.getElementById('puissanceVehicule').textContent='Véhicule : '+puissanceMaxVehicule.toFixed(1).replace('.',',')+' kW max';document.getElementById('puissanceReelle').textContent='Puissance utilisée : '+puissanceUtilisee.toFixed(1).replace('.',',')+' kW';document.getElementById('etat').textContent=puissanceUtilisee<4?'🟢 Charge lente':(puissanceUtilisee<11?'🟡 Charge accélérée':'⚡ Charge rapide AC');sauvegarder();}
+    'Autonomie à la fin de la charge : '
+    + Math.round(autonomieFinale)
+    + ' km';
+                  document.getElementById('puissance').textContent='Puissance utilisée : '+puissanceUtilisee.toFixed(1).replace('.',',')+' kW';const type=(phase==='mono'||vehiculeMonophase)?'1Φ':'3Φ';document.getElementById('puissanceInstallation').textContent='Installation : '+type+' à '+amp+' A ('+puissanceInstallation.toFixed(1).replace('.',',')+' kW)';document.getElementById('puissanceVehicule').textContent='Véhicule : '+puissanceMaxVehicule.toFixed(1).replace('.',',')+' kW max';document.getElementById('puissanceReelle').textContent='Puissance utilisée : '+puissanceUtilisee.toFixed(1).replace('.',',')+' kW';document.getElementById('etat').textContent=puissanceUtilisee<4?'🟢 Charge lente':(puissanceUtilisee<11?'🟡 Charge accélérée':'⚡ Charge rapide AC');sauvegarder();}
 document.addEventListener('DOMContentLoaded',() => {
 
     chargerPreferences();
