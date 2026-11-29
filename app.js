@@ -101,6 +101,37 @@ document.addEventListener(
                 "block";
 
         }
+function isAPK() {
 
+    return window.location.protocol === "capacitor:";
+
+}
+        document.addEventListener(
+    "DOMContentLoaded",
+    () => {
+
+        if (isAPK()) {
+
+            const installCard =
+                document.getElementById(
+                    "installCard"
+                );
+
+            const apkCard =
+                document.getElementById(
+                    "apkCard"
+                );
+
+            if (installCard)
+                installCard.style.display =
+                    "none";
+
+            if (apkCard)
+                apkCard.style.display =
+                    "none";
+        }
+
+    }
+);
     }
 );
