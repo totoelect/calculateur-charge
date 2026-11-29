@@ -32,7 +32,6 @@ Utiliser l'application :
 - Compatible PWA (Progressive Web App)
 - Installation sur Android et iPhone
 - Fonctionnement hors ligne
-- Accès rapide à Smart Life pour les bornes Feyree compatibles
 
 ## 📸 Aperçu
 
@@ -93,7 +92,6 @@ Compatible avec :
 - prises renforcées
 - wallbox monophasées
 - wallbox triphasées
-- bornes Feyree compatibles Smart Life
 
 ## 🛠 Technologies utilisées
 
