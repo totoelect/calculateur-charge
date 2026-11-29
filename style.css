@@ -550,3 +550,26 @@ input[type="range"] {
 
     transform: scale(.98);
 }
+.footer-link {
+
+    text-align: center;
+
+    margin-top: 8px;
+    margin-bottom: 12px;
+
+    font-size: 11px;
+}
+
+.footer-link a {
+
+    color: var(--text2);
+
+    text-decoration: none;
+
+    opacity: .8;
+}
+
+.footer-link a:hover {
+
+    opacity: 1;
+}
