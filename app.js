@@ -1,8 +1,65 @@
 /* Charge EV Premium Mobile - version corrigée */
 const AMPERAGES=[8,10,12,14,16,20,25,32];
 const RENDEMENT=1.00;
-function sauvegarder(){['capacite','puissanceMax','actuel','cible','amp','phase'].forEach(id=>{const e=document.getElementById(id);if(e)localStorage.setItem(id,e.value);});}
-function chargerPreferences(){['capacite','puissanceMax','actuel','cible','amp','phase'].forEach(id=>{const v=localStorage.getItem(id);const e=document.getElementById(id);if(v!==null&&e)e.value=v;});}
+function sauvegarder() {
+
+    [
+        'capacite',
+        'puissanceMax',
+        'autonomie',
+        'actuel',
+        'cible',
+        'amp',
+        'phase'
+    ].forEach(id => {
+
+        const e =
+            document.getElementById(id);
+
+        if (e) {
+
+            localStorage.setItem(
+                id,
+                e.value
+            );
+
+        }
+
+    });
+
+}
+                                                                                         );}
+function chargerPreferences() {
+
+    [
+        'capacite',
+        'puissanceMax',
+        'autonomie',
+        'actuel',
+        'cible',
+        'amp',
+        'phase'
+    ].forEach(id => {
+
+        const v =
+            localStorage.getItem(id);
+
+        const e =
+            document.getElementById(id);
+
+        if (
+            v !== null &&
+            e
+        ) {
+
+            e.value = v;
+
+        }
+
+    });
+
+}
+
 function changeValue(id,delta){const e=document.getElementById(id);let v=parseInt(e.value)+delta;v=Math.max(parseInt(e.min),v);v=Math.min(parseInt(e.max),v);e.value=v;update();}
 function setPhase(mode){document.getElementById('phase').value=mode;document.querySelectorAll('.phase-btn').forEach(b=>b.classList.remove('selected'));document.querySelectorAll('.phase-btn')[mode==='mono'?0:1]?.classList.add('selected');update();}
 function setAmp(v){if(!AMPERAGES.includes(v))v=8;document.getElementById('amp').value=v;document.querySelectorAll('.amp-btn').forEach(b=>{b.classList.remove('selected');if(b.textContent.trim()===v+'A')b.classList.add('selected');});update();}
