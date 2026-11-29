@@ -67,3 +67,29 @@ window.addEventListener(
         );
     }
 );
+document.addEventListener(
+    "DOMContentLoaded",
+    () => {
+
+        const isAndroid =
+            /Android/i.test(
+                navigator.userAgent
+            );
+
+        const apkCard =
+            document.getElementById(
+                "apkCard"
+            );
+
+        if (
+            isAndroid &&
+            apkCard
+        ) {
+
+            apkCard.style.display =
+                "block";
+
+        }
+
+    }
+);
